@@ -11,7 +11,6 @@ import { useNavigate } from "react-router-dom";
 const Setting = () => {
   const auth = getAuth();
 
-  const [editUserDetails, setEditUserDetails] = useState(false);
   const [isValid, setIsValid] = useState(true);
   const [formData, setFormData] = useState({
     name: "",
