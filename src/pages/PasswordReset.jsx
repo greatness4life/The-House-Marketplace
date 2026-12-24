@@ -16,7 +16,6 @@ const PasswordReset = () => {
       toast.success("Password reset sent successfull");
       navigate("/sign-in");
     } catch (error) {
-      console.log(error.code, error.message);
       toast.error("Something went wrong");
     }
   };
